@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamerZone Store</title>
+    <!-- logo pequeño que aparece en la pestaña del navegador -->
+    <link rel="icon" href="assets/icons/logo-navegador.png" type="image/png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header id="inicio" class="header">
+        <!-- menu fijo de la pagina -->
+        <nav class="menu">
+            <a class="logo" href="#inicio">GamerZone Store</a>
+            <a href="#productos">Productos</a>
+            <a href="#ofertas">Ofertas</a>
+            <a href="#usuarios">Usuarios</a>
+            <a href="#marcas">Marcas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <!-- hero de la pagina -->
+        <section class="hero">
+            <h1>Todo para tu zona gamer</h1>
+            <p>
+                Encuentra teclados, mouse, audífonos y accesorios
+                para gamers, streamers y creadores de contenido.
+            </p>
+            <!-- imagen principal -->
+            <img
+                src="assets/images/portada-gamer.jpg"
+                alt="Computadora con accesorios gamer"
+            >
+            <a class="boton" href="#productos">
+                Ver productos
+            </a>
+        </section>
+
+    </header>
+
+    <main>
+
+        <section id="productos" class="bloque">
+            <h2>Productos destacados</h2>
+            <p>
+                Conoce algunos de nuestros productos más solicitados.
+            </p>
+            <section class="productos">
+                <section class="producto">
+                    <img src="assets/images/teclado.jpg" alt="Teclado mecánico gamer">
+                    <h3>Teclado mecanico</h3>
+                    <p>Teclado aula f75 pro inalambrico mecanico </p>
+                    <h3>S/ 279.99</h3>
+                    <a class="boton-producto" href="#contacto">Consultar</a>
+                </section>
+                <section class="producto">
+                    <img src="assets/images/mouse.jpg" alt="Mouse gamer">
+                    <h3>Mouse gamer</h3>
+                    <p> Mouse razer viper v3 RGB</p>
+                    <h3>S/ 199.99</h3>
+                    <a class="boton-producto" href="#contacto">Consultar</a>
+                </section>
+                <section class="producto">
+                    <img src="assets/images/audifonos.jpg" alt="Audífonos gamer">
+                    <h3>Audifonos gamer</h3>
+                    <p>Audifonos razer kraken</p>
+                    <h3>S/ 149.99</h3>
+                    <a class="boton-producto" href="#contacto">Consultar</a>
+                </section>
+            </section>
+        </section>
+
+        <section id="ofertas" class="bloque oferta">
+            <h2>Oferta especial</h2>
+            <h3>Hasta 25% de descuento</h3>
+            <p>Aprovecha nuestras promociones en teclados, mouse y audífonos seleccionados</p>
+            <a class="boton-oferta" href="#contacto"> Solicitar promocion </a>
+        </section>
+
+        <section id="usuarios" class="bloque">
+            <h2>Productos para diferentes usuarios</h2>
+            <p>
+                GamerZone Store ofrece productos para los siguientes usuarios:
+            </p>
+            <ul class="lista-usuarios">
+                <li>
+                    <h3>Gamers casuales:</h3>
+                    accesorios sencillos para mejorar sus partidas
+                </li>
+                <li>
+                    <h3>Gamers competitivos y streamers:</h3>
+                    equipos de mayor precisión y rendimiento
+                </li>
+                <li>
+                    <h3>Creadores de contenido:</h3>
+                    audífonos, micrófonos y accesorios para transmisiones
+                </li>
+                <li>
+                    <h3>Empresas e instituciones:</h3>
+                    productos para salas gamer y laboratorios
+                </li>
+            </ul>
+        </section>
+        <section id="marcas" class="bloque">
+            <h2>Marcas disponibles</h2>
+            <p>Trabajamos con marcas reconocidas del mundo gamer.</p>
+            <ul class="lista-marcas">
+                <li>Logitech</li>
+                <li>HyperX</li>
+                <li>Razer</li>
+                <li>ASUS</li>
+                <li>Corsair</li>
+                <li>Redragon</li>
+            </ul>
+        </section>
+        <section id="contacto" class="bloque">
+
+            <h2>Contacto</h2>
+            <p>Completa el formulario para consultar acerca de algun producto</p>
+            <form>
+                <label for="nombre">
+                    Nombre completo
+                </label>
+                <input id="nombre" type="text" placeholder="Escribe tu nombre" required>
+                <label for="correo">
+                    Correo electrónico
+                </label>
+                <input id="correo" type="email" placeholder="correo@gmail.com" required>
+                <label for="telefono">
+                    Telefono
+                </label>
+                <input id="telefono" type="tel" placeholder="999 999 999">
+
+                <label for="tipoUsuario">
+                    Tipo de usuario
+                </label>
+                <select id="tipoUsuario" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>Gamer casual</option>
+                    <option>Gamer competitivo o streamer</option>
+                    <option>Creador de contenido</option>
+                    <option>Empresa o institución</option>
+                </select>
+                <label for="producto">
+                    Producto de interes
+                </label>
+                <input id="producto" type="text" placeholder="Ejemplo: teclado mecánico">
+
+                <label for="mensaje"> Mensaje </label>
+                <textarea id="mensaje" rows="5" placeholder="Escribe tu consulta" required></textarea>
+                <button type="submit"> Enviar consulta </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p> GamerZone Store - TF de IHC y Tecnologías Moviles</p>
+    </footer>
+</body>
+</html>
